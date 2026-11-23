@@ -1,4 +1,4 @@
-package Backend
+package main
 
 import (
 	"database/sql"
@@ -26,7 +26,6 @@ func initDatabase() {
 	defer db.Close()
 	slog.Info("Connected to the SQLite database successfully.")
 
-	// Get the version of SQLite
 	var sqliteVersion string
 	err = db.QueryRow("select sqlite_version()").Scan(&sqliteVersion)
 	if err != nil {
@@ -35,6 +34,28 @@ func initDatabase() {
 	}
 
 	slog.Info("SQLITE DB Version: " + sqliteVersion)
+}
+
+func initBackendTable() {
+	slog.Info("Creating Backend Table...")
+
+	db, err := sql.Open("sqlite", "./pipeline.db")
+	if err != nil {
+		slog.Error("%d", err)
+		return
+	}
+
+	defer db.Close()
+
+	var backendTable string = `CREATE TABLE BACKEND`
+	var backendTableQuery string = `SELECT * FROM BACKEND`
+
+	_, err = db.Exec(backendTable)
+	if err != nil {
+		slog.Error("%d", err)
+		return
+	}
+
 }
 
 func BackendStart() {

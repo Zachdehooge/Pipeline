@@ -1,4 +1,4 @@
-package Middleware
+package main
 
 /*
 	Handles processing of requests from the consumer before sending to the backend

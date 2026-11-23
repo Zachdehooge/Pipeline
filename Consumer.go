@@ -1,4 +1,4 @@
-package Consumer
+package main
 
 import "log/slog"
 

@@ -1,4 +1,4 @@
-package Simulation
+package main
 
 /*
 	Randomized actions that simulate requests from the consumer to the middleware to be processed and then served back to the client.
