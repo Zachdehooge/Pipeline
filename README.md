@@ -1,2 +1,2 @@
-# Med-Pipeline
+# Pipeline
 A middleware simulator to learn
