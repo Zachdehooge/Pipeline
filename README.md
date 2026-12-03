@@ -1,2 +1,2 @@
 # Med-Pipeline
-A fintech middleware simulator to learn
+A middleware simulator to learn
