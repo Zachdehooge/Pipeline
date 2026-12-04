@@ -1,4 +1,4 @@
-package main
+package gateway
 
 /*
 	Handles processing of requests from the consumer before sending to the backend
